@@ -1,0 +1,26 @@
+{
+  "name": "douyin-draft",
+  "private": true,
+  "type": "module",
+  "description": "用 Stagehand 在抖音创作者中心上传视频并存为草稿（不发布）",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "selftest": "tsx src/selftest.ts",
+    "smoke": "tsx src/index.ts --smoke",
+    "recon": "tsx src/index.ts --recon",
+    "dump": "tsx src/index.ts --dump",
+    "drafts": "tsx src/drafts.ts",
+    "start": "tsx src/index.ts",
+    "act": "tsx src/act.ts",
+    "measure": "node tools/measure.cjs src/index.ts src/act.ts"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "4.5.0",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
